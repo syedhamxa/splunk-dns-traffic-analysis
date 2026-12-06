@@ -1,2 +1,0 @@
-index="dns_log_data" sourcetype="Sample DNS Log Data"
-| stats count as "Total DNS Events"

@@ -1,0 +1,2 @@
+index="dns_log_data" sourcetype="Sample DNS Log Data"
+| stats dc(scr_ip) as "Unique Source IPs"

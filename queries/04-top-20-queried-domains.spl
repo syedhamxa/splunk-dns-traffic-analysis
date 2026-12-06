@@ -1,0 +1,4 @@
+index="dns_log_data" sourcetype="Sample DNS Log Data"
+| stats count as Total_FQDN by fqdn
+| sort - Total_FQDN
+| head 20
